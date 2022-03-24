@@ -136,6 +136,7 @@ GameObject:
   - component: {fileID: 115836782}
   - component: {fileID: 115836781}
   - component: {fileID: 115836780}
+  - component: {fileID: 115836784}
   m_Layer: 5
   m_Name: ScrollArea
   m_TagString: Untagged
@@ -158,10 +159,10 @@ RectTransform:
   m_Father: {fileID: 1332014360}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.00055885, y: 0.002243}
-  m_SizeDelta: {x: 443.23, y: 673.32}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0.002243}
+  m_SizeDelta: {x: 0, y: 673.32}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &115836780
 MonoBehaviour:
@@ -191,8 +192,8 @@ MonoBehaviour:
   m_Content: {fileID: 571449032}
   m_Horizontal: 0
   m_Vertical: 1
-  m_MovementType: 1
-  m_Elasticity: 0.1
+  m_MovementType: 2
+  m_Elasticity: 1
   m_Inertia: 1
   m_DecelerationRate: 0.135
   m_ScrollSensitivity: 1
@@ -244,81 +245,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 115836778}
   m_CullTransparentMesh: 1
---- !u!1 &331814488
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 331814489}
-  - component: {fileID: 331814491}
-  - component: {fileID: 331814490}
-  m_Layer: 5
-  m_Name: Footer
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &331814489
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 331814488}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 2104708764}
-  m_RootOrder: 0
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -414.46875}
-  m_SizeDelta: {x: 0, y: -828.9375}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &331814490
+--- !u!114 &115836784
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 331814488}
+  m_GameObject: {fileID: 115836778}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: a5e6e55794c288045957f7062ddf23f3, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &331814491
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 331814488}
-  m_CullTransparentMesh: 1
+  m_HorizontalFit: 0
+  m_VerticalFit: 0
 --- !u!1 &506602581
 GameObject:
   m_ObjectHideFlags: 0
@@ -429,14 +369,15 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
+  - {fileID: 2136056664}
   - {fileID: 1701390189}
   m_Father: {fileID: 115836779}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.00047112, y: -0.000010026386}
-  m_SizeDelta: {x: 443.23, y: 673.32}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -187.40851}
+  m_SizeDelta: {x: 0, y: 1048.1367}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &578860382
 GameObject:
@@ -471,10 +412,10 @@ RectTransform:
   m_Father: {fileID: 1105920203}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -191.5, y: 0}
-  m_SizeDelta: {x: -433, y: -50}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 0, y: 0.5}
+  m_AnchoredPosition: {x: 60, y: 0}
+  m_SizeDelta: {x: 50, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &578860384
 MonoBehaviour:
@@ -652,7 +593,8 @@ RectTransform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
+  m_Children:
+  - {fileID: 1052269615}
   m_Father: {fileID: 2104708764}
   m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -681,7 +623,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: ebe7aee84f055ce43a0258f73f24de5d, type: 3}
+  m_Sprite: {fileID: 21300000, guid: b3244e35ee7848b439a2f4531909ad86, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -698,6 +640,160 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1026891012}
+  m_CullTransparentMesh: 1
+--- !u!1 &1052269614
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1052269615}
+  - component: {fileID: 1052269617}
+  - component: {fileID: 1052269616}
+  m_Layer: 5
+  m_Name: Text
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1052269615
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1052269614}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 1026891013}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 30}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1052269616
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1052269614}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 10102, guid: 0000000000000000e000000000000000, type: 0}
+    m_FontSize: 18
+    m_FontStyle: 0
+    m_BestFit: 0
+    m_MinSize: 1
+    m_MaxSize: 40
+    m_Alignment: 4
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 0
+    m_VerticalOverflow: 0
+    m_LineSpacing: 1
+  m_Text: CAMBIO CLIMATICO
+--- !u!222 &1052269617
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1052269614}
+  m_CullTransparentMesh: 1
+--- !u!1 &1054230129
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1054230130}
+  - component: {fileID: 1054230132}
+  - component: {fileID: 1054230131}
+  m_Layer: 5
+  m_Name: Footer
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1054230130
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1054230129}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 2104708764}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0.000061035156, y: -415.82632}
+  m_SizeDelta: {x: 0, y: -831.65265}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1054230131
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1054230129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: a5e6e55794c288045957f7062ddf23f3, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1054230132
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1054230129}
   m_CullTransparentMesh: 1
 --- !u!1 &1105920202
 GameObject:
@@ -735,7 +831,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 442.5}
+  m_AnchoredPosition: {x: 0, y: 421}
   m_SizeDelta: {x: 0, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1105920204
@@ -811,7 +907,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: -50, y: 0}
+  m_AnchoredPosition: {x: -60, y: 0}
   m_SizeDelta: {x: 50, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1206661847
@@ -933,7 +1029,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: -40, y: -320}
+  m_SizeDelta: {x: 0, y: -320}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1332014361
 MonoBehaviour:
@@ -1119,12 +1215,12 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 571449032}
-  m_RootOrder: 0
+  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.0000038146973, y: -692.9391}
-  m_SizeDelta: {x: 443.23, y: 2059.194}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: -109.99994}
+  m_SizeDelta: {x: -40, y: -220}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1701390190
 MonoBehaviour:
@@ -1148,18 +1244,37 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 10102, guid: 0000000000000000e000000000000000, type: 0}
-    m_FontSize: 14
+    m_FontSize: 16
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 0
+    m_MaxSize: 126
     m_Alignment: 0
     m_AlignByGeometry: 0
     m_RichText: 1
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: sodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsdsodifjhgdsiougfhbiousdbfoiusibfouisdbfoisdbfsd
+  m_Text: "El cambio clim\xE1tico es el principal desaf\xEDo para el futuro del planeta,
+    con graves consecuencias para el desarrollo y supervivencia de la biodiversidad.
+    Este proceso de alteraci\xF3n del clima y las temperaturas de la Tierra, es consecuencia
+    del calentamiento global - el aumento de la Temperatura media del planeta- Todo
+    ello provocado por el incremento de las emisiones de Gases de Efecto Invernadero
+    (GEI) a la atm\xF3sfera, derivados de las actividades del ser humano y que como
+    resultado deterioran la capa de ozono yt favorecen el cambio clim\xE1tico.\n\nEstas
+    variaciones en el clima tienen importantes impactos a nivel mundial, que en el
+    caso de Canarias se observan en forma de incremento de las temperaturas y disminuci\xF3n
+    de las precipitaciones.\n\nLos espacios naturales juegan un papel fundamental
+    en las estrategias para hacer frente al cambio clim\xE1tico, contribuyendo a
+    la reducci\xF3n de los GEI. Por este motivo, debemos ayudar a la conservaci\xF3n
+    de nuestro patrimonio natural, tan importante y con una gran biodiversidad en
+    la isla de La Gomera.\n\nLos peque\xF1os cambios que puedes hacer t\xFA y que
+    ayudan a la conservaci\xF3n de la naturaleza y de nuestra salud son:\n\n*Haz
+    la visita a pie o en bicicleta.\n*No tires residuos durante el recorrido.\n*Reutiliza
+    y usa envases reciclables.\n*Haz uso de los contenedores para el reciclaje.\n*Cuida
+    de la flora y de la fauna.\n*Haz un buen uso de los recursos naturales.\n\nDe
+    esta manera, con tu buen hacer, respetando lo que te rodea, ayudas a conservar
+    tu entorno, tu salud y nuestro mundo."
 --- !u!222 &1701390191
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1259,7 +1374,7 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_Children:
-  - {fileID: 331814489}
+  - {fileID: 1054230130}
   - {fileID: 1105920203}
   - {fileID: 1026891013}
   - {fileID: 1332014360}
@@ -1271,3 +1386,78 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &2136056663
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2136056664}
+  - component: {fileID: 2136056666}
+  - component: {fileID: 2136056665}
+  m_Layer: 5
+  m_Name: Image
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2136056664
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2136056663}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 571449032}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 424.07}
+  m_SizeDelta: {x: 0, y: 200}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2136056665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2136056663}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 0, b: 0, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &2136056666
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2136056663}
+  m_CullTransparentMesh: 1
