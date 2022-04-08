@@ -1,4 +1,6 @@
-﻿namespace Mapbox.Examples
+﻿using System.Threading;
+
+namespace Mapbox.Examples
 {
 	using UnityEngine;
 	using Mapbox.Utils;
@@ -39,10 +41,37 @@
 				{
 					var instance = Instantiate(_markerPrefab);
 					instance.transform.localPosition = _map.GeoToWorldPosition(_locations[i], true);
+					var texto = instance.GetComponentInChildren<TextMesh>();
+					var nombre = addSaltoLinea(p.Nombre);
+					
+					texto.text = nombre;
+					Thread.Sleep(1);
 					//instance.transform.localScale = new Vector3(_spawnScale, _spawnScale, _spawnScale);
 					_spawnedObjects.Add(instance);
 				}
 			}
+		}
+		
+		
+		private string addSaltoLinea(string nombre)
+		{
+			int tamanioCadena = nombre.Length;
+			string temp = "";
+			 
+			if (tamanioCadena > 10)
+			{
+				
+				for (int i = 0; i < tamanioCadena; i++)
+				{
+					temp += nombre[i];
+					if (i > 10 && nombre[i] == ' ')
+					{
+						temp += "\n";
+					}
+				}
+			}
+
+			return temp;
 		}
 
 		private void Update()
