@@ -42,5 +42,5 @@ MonoBehaviour:
   GenerateXMLDoc: 1
   ARCoreSDK: 0
   DisableARCore: 0
-  Verify32bitOnlyARCoreWhenBuild: 1
+  Verify32bitOnlyARCoreWhenBuild: 0
   VerifyLicenseWhenBuild: 1
